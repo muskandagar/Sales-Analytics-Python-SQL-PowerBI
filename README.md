@@ -20,8 +20,6 @@ This project demonstrates an end-to-end Sales Analytics workflow using Python an
 
 - Python
 - Pandas
-- NumPy
-- Matplotlib
 - Scikit-learn
 - Power BI
 
